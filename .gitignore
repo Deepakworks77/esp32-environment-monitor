@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Esp32 build output
+build/
+*.elf
+*.bin
+
+# Secrets (WiFi passwords, API keys)
+secrets.h
+.env
+
+# Full raw data logs (keep a small sample in data/sample_data.csv instead)
+data/full_*.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
