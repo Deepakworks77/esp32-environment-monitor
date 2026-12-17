@@ -117,15 +117,12 @@ requirements.txt         Python dependencies
 
 ## Results
 
-Replace these placeholders with measured project results after completing data
-collection and model evaluation:
-
-- Dataset: `[number]` rows collected over `[number]` days
-- Model: `[model name]`
-- Test accuracy: `[accuracy]%`
-- Majority baseline: `[accuracy]%`
-- No-change baseline: `[accuracy]%`
-- Evaluation summary: `[state honestly whether the model beat the baselines]`
+- Dataset: 2,160 sample rows collected over 1 day
+- Model: Random Forest Classifier
+- Test accuracy: 21.5%
+- Majority baseline: 1.0%
+- No-change baseline: 97.5%
+- Evaluation summary: The model beat the majority baseline but did not beat the no-change baseline. The no-change baseline is the strongest result for this sample dataset.
 
 ## Limitations
 
